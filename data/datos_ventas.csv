@@ -1,0 +1,1001 @@
+id_venta,fecha,producto,cantidad,precio,categoria,region
+1,2026-06-01,Laptop,2,2500,Equipos,Norte
+2,2026-06-01,Mouse,5,50,Periféricos,Sur
+3,2026-06-01,Teclado,3,120,Periféricos,Este
+4,2026-02-01,Mouse,1,50,Periféricos,Este
+5,2026-05-23,Monitor,3,350,Equipos,Norte
+6,2025-12-09,Mouse,10,50,Periféricos,Oeste
+7,2026-01-29,Laptop,1,2500,Equipos,Sur
+8,2026-05-16,Laptop,3,2500,Equipos,Sur
+9,2026-04-30,Disco SSD,4,150,Accesorios,Oeste
+10,2026-05-28,Auriculares,1,80,Accesorios,Sur
+11,2026-01-09,Disco SSD,6,150,Accesorios,Este
+12,2025-12-24,Monitor,6,350,Equipos,Norte
+13,2026-02-27,Disco SSD,2,150,Accesorios,Este
+14,2026-04-17,Auriculares,1,80,Accesorios,Oeste
+15,2026-04-21,Mouse,7,50,Periféricos,Norte
+16,2026-04-27,Auriculares,10,80,Accesorios,Este
+17,2026-05-19,Monitor,2,350,Equipos,Norte
+18,2026-01-29,Monitor,5,350,Equipos,Norte
+19,2026-03-27,Mouse,7,50,Periféricos,Este
+20,2026-03-01,Webcam,3,90,Accesorios,Este
+21,2026-05-05,Monitor,5,350,Equipos,Norte
+22,2026-01-11,Teclado,9,120,Periféricos,Sur
+23,2026-05-13,Tarjeta Gráfica,2,800,Equipos,Este
+24,2026-01-28,Monitor,6,350,Equipos,Norte
+25,2026-02-07,Laptop,2,2500,Equipos,Oeste
+26,2026-01-24,Mouse,4,50,Periféricos,Este
+27,2026-01-06,Tarjeta Gráfica,2,800,Equipos,Oeste
+28,2026-04-23,Auriculares,3,80,Accesorios,Sur
+29,2026-04-29,Auriculares,10,80,Accesorios,Oeste
+30,2026-01-05,Disco SSD,6,150,Accesorios,Sur
+31,2025-12-29,Tarjeta Gráfica,1,800,Equipos,Norte
+32,2026-05-02,Teclado,3,120,Periféricos,Oeste
+33,2026-05-02,Mouse,7,50,Periféricos,Oeste
+34,2026-04-21,Tarjeta Gráfica,3,800,Equipos,Este
+35,2026-05-24,Laptop,3,2500,Equipos,Norte
+36,2026-02-14,Auriculares,6,80,Accesorios,Norte
+37,2025-12-01,Disco SSD,3,150,Accesorios,Oeste
+38,2026-04-09,Auriculares,9,80,Accesorios,Sur
+39,2026-01-09,Mouse,5,50,Periféricos,Sur
+40,2026-05-03,Webcam,3,90,Accesorios,Norte
+41,2025-12-29,Webcam,8,90,Accesorios,Norte
+42,2025-12-15,Webcam,5,90,Accesorios,Sur
+43,2025-12-22,Monitor,10,350,Equipos,Norte
+44,2026-01-02,Tarjeta Gráfica,1,800,Equipos,Sur
+45,2026-02-06,Tarjeta Gráfica,3,800,Equipos,Sur
+46,2026-02-18,Disco SSD,4,150,Accesorios,Sur
+47,2026-04-12,Disco SSD,6,150,Accesorios,Oeste
+48,2026-01-27,Tarjeta Gráfica,1,800,Equipos,Sur
+49,2026-04-30,Mouse,6,50,Periféricos,Norte
+50,2025-12-02,Monitor,10,350,Equipos,Sur
+51,2025-12-18,Mouse,1,50,Periféricos,Sur
+52,2026-04-11,Laptop,2,2500,Equipos,Norte
+53,2026-01-24,Monitor,5,350,Equipos,Oeste
+54,2026-02-01,Teclado,10,120,Periféricos,Oeste
+55,2025-12-25,Tarjeta Gráfica,2,800,Equipos,Sur
+56,2026-03-19,Mouse,7,50,Periféricos,Este
+57,2026-05-22,Disco SSD,8,150,Accesorios,Norte
+58,2026-02-25,Mouse,1,50,Periféricos,Oeste
+59,2026-01-18,Mouse,4,50,Periféricos,Sur
+60,2026-01-16,Tarjeta Gráfica,1,800,Equipos,Oeste
+61,2025-12-20,Auriculares,8,80,Accesorios,Sur
+62,2025-12-13,Tarjeta Gráfica,3,800,Equipos,Norte
+63,2026-01-12,Laptop,1,2500,Equipos,Sur
+64,2026-01-24,Disco SSD,8,150,Accesorios,Oeste
+65,2026-03-08,Disco SSD,1,150,Accesorios,Sur
+66,2026-03-27,Laptop,2,2500,Equipos,Este
+67,2026-01-09,Auriculares,7,80,Accesorios,Oeste
+68,2025-12-15,Monitor,5,350,Equipos,Sur
+69,2025-12-15,Laptop,3,2500,Equipos,Este
+70,2026-04-08,Laptop,3,2500,Equipos,Oeste
+71,2026-01-17,Teclado,1,120,Periféricos,Norte
+72,2026-05-22,Mouse,10,50,Periféricos,Norte
+73,2026-04-25,Monitor,7,350,Equipos,Norte
+74,2026-05-08,Monitor,10,350,Equipos,Norte
+75,2026-02-05,Mouse,7,50,Periféricos,Este
+76,2026-02-06,Monitor,6,350,Equipos,Sur
+77,2026-03-28,Disco SSD,3,150,Accesorios,Este
+78,2026-03-28,Webcam,2,90,Accesorios,Norte
+79,2026-04-09,Mouse,2,50,Periféricos,Sur
+80,2025-12-18,Auriculares,3,80,Accesorios,Este
+81,2026-01-10,Monitor,6,350,Equipos,Este
+82,2026-05-06,Tarjeta Gráfica,3,800,Equipos,Este
+83,2026-05-19,Laptop,3,2500,Equipos,Este
+84,2025-12-30,Mouse,3,50,Periféricos,Este
+85,2026-02-08,Mouse,9,50,Periféricos,Sur
+86,2026-02-26,Auriculares,10,80,Accesorios,Sur
+87,2026-02-03,Monitor,5,350,Equipos,Oeste
+88,2026-02-09,Laptop,1,2500,Equipos,Oeste
+89,2026-01-03,Laptop,1,2500,Equipos,Este
+90,2026-04-21,Auriculares,3,80,Accesorios,Oeste
+91,2025-12-29,Disco SSD,9,150,Accesorios,Norte
+92,2026-03-05,Mouse,3,50,Periféricos,Norte
+93,2025-12-11,Teclado,7,120,Periféricos,Sur
+94,2026-03-02,Auriculares,6,80,Accesorios,Norte
+95,2026-03-01,Monitor,4,350,Equipos,Norte
+96,2026-01-30,Disco SSD,10,150,Accesorios,Sur
+97,2025-12-07,Teclado,3,120,Periféricos,Oeste
+98,2026-05-21,Teclado,6,120,Periféricos,Oeste
+99,2026-05-29,Monitor,5,350,Equipos,Sur
+100,2026-03-31,Mouse,7,50,Periféricos,Norte
+101,2026-02-28,Monitor,4,350,Equipos,Oeste
+102,2025-12-07,Auriculares,4,80,Accesorios,Sur
+103,2026-02-10,Monitor,7,350,Equipos,Este
+104,2026-05-14,Mouse,5,50,Periféricos,Este
+105,2025-12-08,Disco SSD,9,150,Accesorios,Este
+106,2026-04-28,Mouse,5,50,Periféricos,Sur
+107,2026-05-02,Auriculares,1,80,Accesorios,Norte
+108,2026-03-22,Disco SSD,6,150,Accesorios,Este
+109,2026-02-04,Mouse,7,50,Periféricos,Sur
+110,2025-12-01,Laptop,3,2500,Equipos,Oeste
+111,2025-12-18,Monitor,6,350,Equipos,Oeste
+112,2026-05-19,Webcam,10,90,Accesorios,Este
+113,2026-05-20,Mouse,5,50,Periféricos,Este
+114,2026-05-28,Disco SSD,6,150,Accesorios,Oeste
+115,2026-01-19,Auriculares,9,80,Accesorios,Sur
+116,2026-05-07,Disco SSD,7,150,Accesorios,Sur
+117,2026-02-16,Auriculares,7,80,Accesorios,Norte
+118,2026-04-28,Auriculares,4,80,Accesorios,Oeste
+119,2026-03-24,Webcam,8,90,Accesorios,Oeste
+120,2026-01-13,Monitor,9,350,Equipos,Oeste
+121,2025-12-24,Mouse,5,50,Periféricos,Este
+122,2026-01-20,Monitor,5,350,Equipos,Sur
+123,2026-02-01,Teclado,1,120,Periféricos,Norte
+124,2026-03-27,Tarjeta Gráfica,3,800,Equipos,Norte
+125,2026-05-28,Disco SSD,10,150,Accesorios,Sur
+126,2026-02-01,Disco SSD,8,150,Accesorios,Oeste
+127,2026-03-19,Teclado,1,120,Periféricos,Norte
+128,2025-12-13,Monitor,3,350,Equipos,Oeste
+129,2026-01-04,Monitor,2,350,Equipos,Oeste
+130,2026-03-24,Tarjeta Gráfica,3,800,Equipos,Este
+131,2026-01-10,Disco SSD,9,150,Accesorios,Oeste
+132,2026-02-02,Tarjeta Gráfica,2,800,Equipos,Este
+133,2026-05-10,Auriculares,9,80,Accesorios,Oeste
+134,2025-12-20,Monitor,5,350,Equipos,Oeste
+135,2026-02-24,Auriculares,4,80,Accesorios,Este
+136,2026-01-05,Webcam,9,90,Accesorios,Norte
+137,2026-05-27,Teclado,4,120,Periféricos,Oeste
+138,2026-03-17,Teclado,4,120,Periféricos,Norte
+139,2026-03-17,Disco SSD,6,150,Accesorios,Oeste
+140,2026-03-10,Laptop,1,2500,Equipos,Oeste
+141,2026-04-02,Laptop,3,2500,Equipos,Oeste
+142,2026-03-10,Laptop,2,2500,Equipos,Este
+143,2026-04-04,Disco SSD,9,150,Accesorios,Sur
+144,2026-04-04,Monitor,5,350,Equipos,Oeste
+145,2026-05-21,Laptop,2,2500,Equipos,Este
+146,2026-01-02,Disco SSD,3,150,Accesorios,Oeste
+147,2025-12-22,Laptop,2,2500,Equipos,Norte
+148,2026-01-16,Disco SSD,3,150,Accesorios,Oeste
+149,2026-02-22,Laptop,2,2500,Equipos,Oeste
+150,2026-02-25,Monitor,8,350,Equipos,Este
+151,2026-02-03,Disco SSD,5,150,Accesorios,Oeste
+152,2026-04-18,Mouse,8,50,Periféricos,Norte
+153,2026-05-16,Laptop,2,2500,Equipos,Sur
+154,2026-02-02,Mouse,1,50,Periféricos,Norte
+155,2026-01-31,Monitor,1,350,Equipos,Sur
+156,2026-04-24,Teclado,8,120,Periféricos,Norte
+157,2026-03-05,Monitor,8,350,Equipos,Este
+158,2026-01-11,Teclado,10,120,Periféricos,Norte
+159,2026-02-18,Auriculares,2,80,Accesorios,Norte
+160,2025-12-20,Disco SSD,7,150,Accesorios,Sur
+161,2026-05-25,Monitor,2,350,Equipos,Este
+162,2026-02-27,Mouse,10,50,Periféricos,Norte
+163,2026-04-09,Disco SSD,6,150,Accesorios,Norte
+164,2026-04-05,Webcam,1,90,Accesorios,Oeste
+165,2026-05-12,Mouse,7,50,Periféricos,Este
+166,2026-03-22,Tarjeta Gráfica,3,800,Equipos,Sur
+167,2026-05-07,Teclado,9,120,Periféricos,Este
+168,2026-05-01,Tarjeta Gráfica,2,800,Equipos,Oeste
+169,2025-12-23,Auriculares,6,80,Accesorios,Sur
+170,2026-03-29,Auriculares,8,80,Accesorios,Sur
+171,2026-04-06,Disco SSD,6,150,Accesorios,Norte
+172,2026-01-24,Webcam,3,90,Accesorios,Oeste
+173,2026-02-10,Webcam,5,90,Accesorios,Este
+174,2026-04-12,Auriculares,9,80,Accesorios,Norte
+175,2026-03-15,Monitor,2,350,Equipos,Sur
+176,2026-05-26,Tarjeta Gráfica,3,800,Equipos,Sur
+177,2026-03-25,Tarjeta Gráfica,3,800,Equipos,Oeste
+178,2026-01-26,Laptop,1,2500,Equipos,Este
+179,2026-05-19,Disco SSD,4,150,Accesorios,Este
+180,2026-03-19,Webcam,8,90,Accesorios,Este
+181,2026-02-08,Webcam,6,90,Accesorios,Oeste
+182,2025-12-31,Auriculares,5,80,Accesorios,Sur
+183,2026-04-17,Monitor,6,350,Equipos,Norte
+184,2026-04-03,Teclado,4,120,Periféricos,Sur
+185,2025-12-26,Auriculares,10,80,Accesorios,Este
+186,2026-03-03,Monitor,5,350,Equipos,Sur
+187,2026-04-16,Teclado,5,120,Periféricos,Norte
+188,2025-12-14,Teclado,5,120,Periféricos,Norte
+189,2025-12-27,Auriculares,3,80,Accesorios,Oeste
+190,2026-03-31,Laptop,3,2500,Equipos,Este
+191,2026-01-17,Tarjeta Gráfica,2,800,Equipos,Este
+192,2025-12-30,Laptop,2,2500,Equipos,Oeste
+193,2025-12-19,Mouse,7,50,Periféricos,Oeste
+194,2026-04-24,Laptop,1,2500,Equipos,Sur
+195,2025-12-31,Auriculares,2,80,Accesorios,Sur
+196,2026-04-13,Disco SSD,10,150,Accesorios,Sur
+197,2026-02-15,Disco SSD,8,150,Accesorios,Oeste
+198,2026-05-06,Disco SSD,5,150,Accesorios,Norte
+199,2026-02-06,Mouse,4,50,Periféricos,Sur
+200,2026-01-14,Mouse,3,50,Periféricos,Sur
+201,2026-03-15,Mouse,3,50,Periféricos,Norte
+202,2026-02-13,Tarjeta Gráfica,3,800,Equipos,Oeste
+203,2026-05-30,Laptop,1,2500,Equipos,Este
+204,2026-05-25,Auriculares,8,80,Accesorios,Norte
+205,2026-03-19,Monitor,5,350,Equipos,Sur
+206,2026-05-15,Mouse,9,50,Periféricos,Sur
+207,2025-12-19,Teclado,5,120,Periféricos,Sur
+208,2026-05-02,Laptop,1,2500,Equipos,Este
+209,2026-03-30,Auriculares,8,80,Accesorios,Norte
+210,2026-04-08,Auriculares,7,80,Accesorios,Este
+211,2026-05-03,Tarjeta Gráfica,2,800,Equipos,Norte
+212,2026-05-04,Laptop,2,2500,Equipos,Este
+213,2026-01-28,Auriculares,1,80,Accesorios,Norte
+214,2026-04-27,Laptop,3,2500,Equipos,Este
+215,2026-04-12,Laptop,1,2500,Equipos,Oeste
+216,2026-04-29,Tarjeta Gráfica,2,800,Equipos,Sur
+217,2026-03-31,Disco SSD,8,150,Accesorios,Norte
+218,2026-02-21,Webcam,7,90,Accesorios,Este
+219,2026-03-16,Mouse,3,50,Periféricos,Este
+220,2026-04-20,Tarjeta Gráfica,2,800,Equipos,Oeste
+221,2026-02-19,Laptop,2,2500,Equipos,Norte
+222,2026-03-14,Auriculares,6,80,Accesorios,Norte
+223,2026-03-16,Laptop,3,2500,Equipos,Oeste
+224,2026-05-09,Laptop,1,2500,Equipos,Este
+225,2025-12-14,Tarjeta Gráfica,3,800,Equipos,Oeste
+226,2026-02-12,Monitor,5,350,Equipos,Sur
+227,2026-01-01,Tarjeta Gráfica,3,800,Equipos,Oeste
+228,2026-01-10,Laptop,3,2500,Equipos,Sur
+229,2026-04-21,Auriculares,9,80,Accesorios,Norte
+230,2025-12-30,Disco SSD,2,150,Accesorios,Sur
+231,2026-04-07,Tarjeta Gráfica,1,800,Equipos,Sur
+232,2026-03-17,Auriculares,9,80,Accesorios,Este
+233,2026-03-27,Tarjeta Gráfica,2,800,Equipos,Sur
+234,2026-05-03,Teclado,7,120,Periféricos,Sur
+235,2026-03-17,Teclado,2,120,Periféricos,Este
+236,2025-12-01,Webcam,9,90,Accesorios,Este
+237,2026-01-08,Auriculares,5,80,Accesorios,Oeste
+238,2026-02-27,Tarjeta Gráfica,3,800,Equipos,Oeste
+239,2026-03-27,Webcam,9,90,Accesorios,Oeste
+240,2026-04-26,Webcam,4,90,Accesorios,Sur
+241,2025-12-12,Disco SSD,4,150,Accesorios,Oeste
+242,2026-03-09,Webcam,8,90,Accesorios,Oeste
+243,2026-01-02,Teclado,8,120,Periféricos,Norte
+244,2025-12-26,Webcam,2,90,Accesorios,Oeste
+245,2026-03-15,Tarjeta Gráfica,1,800,Equipos,Sur
+246,2026-02-06,Teclado,2,120,Periféricos,Oeste
+247,2026-05-16,Webcam,10,90,Accesorios,Oeste
+248,2026-02-20,Mouse,6,50,Periféricos,Oeste
+249,2026-05-08,Tarjeta Gráfica,3,800,Equipos,Norte
+250,2026-01-28,Mouse,4,50,Periféricos,Este
+251,2026-05-12,Mouse,7,50,Periféricos,Norte
+252,2026-05-27,Mouse,8,50,Periféricos,Sur
+253,2026-02-22,Auriculares,1,80,Accesorios,Norte
+254,2026-03-06,Laptop,2,2500,Equipos,Este
+255,2026-04-15,Disco SSD,3,150,Accesorios,Sur
+256,2026-01-13,Disco SSD,10,150,Accesorios,Sur
+257,2026-05-08,Teclado,2,120,Periféricos,Oeste
+258,2026-01-29,Monitor,8,350,Equipos,Sur
+259,2026-03-28,Tarjeta Gráfica,3,800,Equipos,Este
+260,2026-02-12,Auriculares,1,80,Accesorios,Oeste
+261,2026-02-27,Teclado,2,120,Periféricos,Oeste
+262,2026-03-27,Auriculares,7,80,Accesorios,Este
+263,2026-04-03,Auriculares,4,80,Accesorios,Oeste
+264,2026-04-26,Mouse,4,50,Periféricos,Oeste
+265,2026-05-29,Webcam,10,90,Accesorios,Este
+266,2026-02-09,Auriculares,1,80,Accesorios,Oeste
+267,2026-05-05,Laptop,3,2500,Equipos,Norte
+268,2026-05-05,Tarjeta Gráfica,2,800,Equipos,Sur
+269,2026-05-08,Webcam,4,90,Accesorios,Sur
+270,2026-05-10,Auriculares,3,80,Accesorios,Norte
+271,2025-12-09,Laptop,2,2500,Equipos,Oeste
+272,2026-02-14,Webcam,3,90,Accesorios,Norte
+273,2026-01-21,Webcam,7,90,Accesorios,Sur
+274,2026-04-15,Teclado,9,120,Periféricos,Este
+275,2026-04-03,Auriculares,3,80,Accesorios,Este
+276,2026-03-30,Auriculares,6,80,Accesorios,Norte
+277,2026-05-23,Mouse,3,50,Periféricos,Sur
+278,2025-12-24,Disco SSD,9,150,Accesorios,Este
+279,2026-04-17,Disco SSD,1,150,Accesorios,Este
+280,2026-05-22,Mouse,8,50,Periféricos,Este
+281,2026-05-13,Auriculares,10,80,Accesorios,Oeste
+282,2026-03-31,Webcam,2,90,Accesorios,Sur
+283,2026-05-06,Laptop,3,2500,Equipos,Este
+284,2026-05-29,Monitor,2,350,Equipos,Oeste
+285,2026-01-05,Auriculares,7,80,Accesorios,Norte
+286,2026-04-06,Laptop,1,2500,Equipos,Este
+287,2026-04-17,Mouse,2,50,Periféricos,Sur
+288,2026-03-05,Teclado,7,120,Periféricos,Oeste
+289,2026-03-17,Disco SSD,10,150,Accesorios,Sur
+290,2026-02-10,Mouse,8,50,Periféricos,Oeste
+291,2026-01-25,Laptop,3,2500,Equipos,Este
+292,2026-03-03,Tarjeta Gráfica,2,800,Equipos,Sur
+293,2025-12-16,Mouse,6,50,Periféricos,Este
+294,2026-01-01,Disco SSD,5,150,Accesorios,Sur
+295,2026-05-14,Tarjeta Gráfica,1,800,Equipos,Sur
+296,2026-02-01,Laptop,1,2500,Equipos,Este
+297,2025-12-18,Teclado,10,120,Periféricos,Sur
+298,2026-01-29,Monitor,10,350,Equipos,Sur
+299,2026-02-09,Webcam,3,90,Accesorios,Norte
+300,2026-01-14,Teclado,3,120,Periféricos,Este
+301,2025-12-04,Mouse,1,50,Periféricos,Sur
+302,2025-12-05,Webcam,4,90,Accesorios,Este
+303,2026-01-02,Teclado,5,120,Periféricos,Norte
+304,2025-12-17,Disco SSD,9,150,Accesorios,Norte
+305,2026-04-11,Tarjeta Gráfica,2,800,Equipos,Este
+306,2026-05-07,Mouse,8,50,Periféricos,Sur
+307,2026-03-28,Laptop,3,2500,Equipos,Este
+308,2026-03-13,Laptop,1,2500,Equipos,Oeste
+309,2026-03-24,Disco SSD,2,150,Accesorios,Oeste
+310,2026-05-05,Mouse,2,50,Periféricos,Este
+311,2026-02-09,Teclado,2,120,Periféricos,Sur
+312,2026-03-27,Webcam,7,90,Accesorios,Este
+313,2026-05-17,Disco SSD,2,150,Accesorios,Norte
+314,2026-01-28,Monitor,7,350,Equipos,Oeste
+315,2026-03-13,Disco SSD,6,150,Accesorios,Oeste
+316,2026-03-20,Disco SSD,2,150,Accesorios,Este
+317,2026-01-09,Webcam,5,90,Accesorios,Este
+318,2025-12-22,Tarjeta Gráfica,1,800,Equipos,Norte
+319,2026-03-06,Mouse,7,50,Periféricos,Norte
+320,2026-04-30,Teclado,9,120,Periféricos,Norte
+321,2026-03-01,Webcam,2,90,Accesorios,Oeste
+322,2026-05-03,Disco SSD,1,150,Accesorios,Este
+323,2026-04-27,Auriculares,6,80,Accesorios,Norte
+324,2026-01-27,Monitor,3,350,Equipos,Oeste
+325,2025-12-30,Mouse,6,50,Periféricos,Este
+326,2026-03-20,Auriculares,10,80,Accesorios,Sur
+327,2025-12-08,Laptop,3,2500,Equipos,Este
+328,2026-02-25,Teclado,5,120,Periféricos,Este
+329,2026-01-06,Webcam,1,90,Accesorios,Sur
+330,2026-05-12,Disco SSD,2,150,Accesorios,Sur
+331,2026-03-07,Laptop,1,2500,Equipos,Sur
+332,2026-01-10,Disco SSD,8,150,Accesorios,Este
+333,2026-04-25,Webcam,5,90,Accesorios,Este
+334,2026-01-10,Mouse,1,50,Periféricos,Sur
+335,2026-02-08,Laptop,3,2500,Equipos,Norte
+336,2026-04-04,Tarjeta Gráfica,3,800,Equipos,Oeste
+337,2026-01-25,Tarjeta Gráfica,2,800,Equipos,Este
+338,2025-12-29,Mouse,6,50,Periféricos,Oeste
+339,2026-04-14,Auriculares,10,80,Accesorios,Oeste
+340,2026-03-12,Auriculares,1,80,Accesorios,Sur
+341,2026-02-16,Laptop,1,2500,Equipos,Sur
+342,2026-02-13,Monitor,3,350,Equipos,Este
+343,2026-04-07,Webcam,2,90,Accesorios,Norte
+344,2026-03-08,Disco SSD,3,150,Accesorios,Sur
+345,2025-12-19,Monitor,9,350,Equipos,Este
+346,2025-12-05,Disco SSD,1,150,Accesorios,Oeste
+347,2026-04-27,Tarjeta Gráfica,1,800,Equipos,Este
+348,2026-05-13,Disco SSD,10,150,Accesorios,Oeste
+349,2026-03-14,Disco SSD,5,150,Accesorios,Norte
+350,2026-05-08,Laptop,2,2500,Equipos,Sur
+351,2025-12-23,Tarjeta Gráfica,3,800,Equipos,Este
+352,2026-03-22,Disco SSD,2,150,Accesorios,Sur
+353,2026-03-12,Disco SSD,9,150,Accesorios,Norte
+354,2026-02-24,Auriculares,6,80,Accesorios,Sur
+355,2026-04-15,Teclado,2,120,Periféricos,Norte
+356,2026-05-15,Monitor,6,350,Equipos,Este
+357,2026-01-07,Teclado,4,120,Periféricos,Norte
+358,2026-05-04,Auriculares,4,80,Accesorios,Sur
+359,2026-05-10,Teclado,2,120,Periféricos,Sur
+360,2026-05-24,Tarjeta Gráfica,2,800,Equipos,Oeste
+361,2026-03-23,Webcam,6,90,Accesorios,Sur
+362,2026-05-11,Mouse,8,50,Periféricos,Oeste
+363,2026-03-01,Auriculares,5,80,Accesorios,Norte
+364,2026-03-26,Mouse,5,50,Periféricos,Oeste
+365,2026-02-12,Laptop,1,2500,Equipos,Este
+366,2026-03-29,Mouse,2,50,Periféricos,Oeste
+367,2026-02-21,Laptop,2,2500,Equipos,Sur
+368,2025-12-16,Tarjeta Gráfica,3,800,Equipos,Sur
+369,2025-12-22,Tarjeta Gráfica,1,800,Equipos,Este
+370,2026-03-23,Teclado,1,120,Periféricos,Sur
+371,2026-03-04,Tarjeta Gráfica,3,800,Equipos,Sur
+372,2026-03-15,Webcam,5,90,Accesorios,Oeste
+373,2026-05-11,Webcam,10,90,Accesorios,Norte
+374,2025-12-25,Webcam,2,90,Accesorios,Este
+375,2026-05-18,Disco SSD,5,150,Accesorios,Este
+376,2026-04-29,Teclado,6,120,Periféricos,Norte
+377,2026-05-17,Teclado,6,120,Periféricos,Este
+378,2026-02-18,Disco SSD,3,150,Accesorios,Norte
+379,2026-05-21,Disco SSD,6,150,Accesorios,Sur
+380,2025-12-05,Mouse,7,50,Periféricos,Este
+381,2026-01-24,Webcam,5,90,Accesorios,Sur
+382,2026-01-27,Webcam,8,90,Accesorios,Sur
+383,2026-02-14,Teclado,3,120,Periféricos,Norte
+384,2026-05-19,Mouse,9,50,Periféricos,Norte
+385,2026-05-02,Webcam,10,90,Accesorios,Sur
+386,2026-01-16,Disco SSD,3,150,Accesorios,Sur
+387,2026-03-16,Teclado,8,120,Periféricos,Norte
+388,2026-05-06,Webcam,4,90,Accesorios,Oeste
+389,2026-04-16,Auriculares,8,80,Accesorios,Sur
+390,2026-01-19,Monitor,5,350,Equipos,Oeste
+391,2026-03-29,Webcam,10,90,Accesorios,Oeste
+392,2026-01-11,Auriculares,7,80,Accesorios,Oeste
+393,2026-02-03,Monitor,10,350,Equipos,Sur
+394,2026-03-06,Laptop,3,2500,Equipos,Oeste
+395,2026-02-11,Mouse,9,50,Periféricos,Norte
+396,2026-03-26,Mouse,3,50,Periféricos,Este
+397,2026-01-26,Teclado,7,120,Periféricos,Norte
+398,2026-03-17,Tarjeta Gráfica,2,800,Equipos,Norte
+399,2026-01-30,Laptop,2,2500,Equipos,Este
+400,2026-01-27,Disco SSD,2,150,Accesorios,Este
+401,2026-05-16,Laptop,2,2500,Equipos,Norte
+402,2025-12-10,Webcam,3,90,Accesorios,Sur
+403,2026-05-30,Auriculares,8,80,Accesorios,Sur
+404,2025-12-21,Tarjeta Gráfica,2,800,Equipos,Norte
+405,2026-01-08,Laptop,2,2500,Equipos,Sur
+406,2026-01-30,Disco SSD,2,150,Accesorios,Este
+407,2026-01-31,Auriculares,2,80,Accesorios,Norte
+408,2025-12-17,Disco SSD,10,150,Accesorios,Oeste
+409,2026-05-11,Mouse,8,50,Periféricos,Norte
+410,2026-03-20,Monitor,3,350,Equipos,Este
+411,2026-01-31,Laptop,3,2500,Equipos,Este
+412,2026-04-14,Disco SSD,3,150,Accesorios,Norte
+413,2026-03-10,Webcam,2,90,Accesorios,Norte
+414,2026-03-06,Tarjeta Gráfica,1,800,Equipos,Oeste
+415,2025-12-18,Auriculares,1,80,Accesorios,Este
+416,2026-04-28,Webcam,4,90,Accesorios,Norte
+417,2026-03-01,Webcam,3,90,Accesorios,Norte
+418,2026-05-28,Webcam,3,90,Accesorios,Oeste
+419,2026-01-04,Tarjeta Gráfica,3,800,Equipos,Sur
+420,2026-02-14,Mouse,8,50,Periféricos,Norte
+421,2025-12-11,Monitor,1,350,Equipos,Sur
+422,2026-04-19,Webcam,5,90,Accesorios,Oeste
+423,2026-05-15,Tarjeta Gráfica,2,800,Equipos,Norte
+424,2025-12-13,Monitor,5,350,Equipos,Este
+425,2026-03-05,Webcam,5,90,Accesorios,Norte
+426,2026-03-09,Disco SSD,7,150,Accesorios,Oeste
+427,2026-05-27,Webcam,3,90,Accesorios,Oeste
+428,2025-12-22,Tarjeta Gráfica,2,800,Equipos,Este
+429,2026-05-04,Disco SSD,2,150,Accesorios,Oeste
+430,2026-02-21,Teclado,9,120,Periféricos,Este
+431,2026-05-19,Mouse,2,50,Periféricos,Este
+432,2026-05-04,Auriculares,5,80,Accesorios,Oeste
+433,2026-02-28,Disco SSD,3,150,Accesorios,Oeste
+434,2026-05-07,Tarjeta Gráfica,1,800,Equipos,Este
+435,2025-12-20,Disco SSD,5,150,Accesorios,Norte
+436,2025-12-08,Disco SSD,6,150,Accesorios,Sur
+437,2025-12-09,Teclado,10,120,Periféricos,Oeste
+438,2026-05-15,Teclado,2,120,Periféricos,Sur
+439,2026-04-25,Webcam,6,90,Accesorios,Oeste
+440,2026-05-23,Laptop,3,2500,Equipos,Sur
+441,2026-03-24,Tarjeta Gráfica,2,800,Equipos,Este
+442,2026-04-15,Mouse,10,50,Periféricos,Sur
+443,2026-05-16,Webcam,7,90,Accesorios,Este
+444,2025-12-07,Auriculares,4,80,Accesorios,Norte
+445,2026-04-23,Teclado,8,120,Periféricos,Oeste
+446,2026-05-30,Mouse,5,50,Periféricos,Este
+447,2026-05-27,Tarjeta Gráfica,1,800,Equipos,Este
+448,2026-01-04,Tarjeta Gráfica,1,800,Equipos,Norte
+449,2026-03-24,Mouse,8,50,Periféricos,Sur
+450,2025-12-17,Mouse,6,50,Periféricos,Este
+451,2026-05-29,Auriculares,5,80,Accesorios,Sur
+452,2026-01-01,Teclado,6,120,Periféricos,Sur
+453,2026-04-06,Monitor,3,350,Equipos,Sur
+454,2026-03-30,Laptop,2,2500,Equipos,Este
+455,2025-12-17,Teclado,10,120,Periféricos,Norte
+456,2026-04-14,Auriculares,7,80,Accesorios,Oeste
+457,2026-01-02,Disco SSD,7,150,Accesorios,Norte
+458,2026-03-30,Webcam,2,90,Accesorios,Oeste
+459,2026-01-03,Webcam,3,90,Accesorios,Sur
+460,2026-01-01,Disco SSD,9,150,Accesorios,Norte
+461,2026-01-11,Teclado,5,120,Periféricos,Sur
+462,2026-04-12,Webcam,4,90,Accesorios,Este
+463,2026-01-20,Auriculares,2,80,Accesorios,Este
+464,2026-05-07,Auriculares,3,80,Accesorios,Este
+465,2026-05-01,Mouse,9,50,Periféricos,Sur
+466,2026-04-24,Teclado,3,120,Periféricos,Este
+467,2025-12-12,Laptop,1,2500,Equipos,Norte
+468,2026-05-08,Auriculares,4,80,Accesorios,Oeste
+469,2026-05-14,Laptop,2,2500,Equipos,Este
+470,2026-05-25,Auriculares,8,80,Accesorios,Sur
+471,2025-12-19,Disco SSD,5,150,Accesorios,Oeste
+472,2026-03-17,Laptop,1,2500,Equipos,Oeste
+473,2026-02-26,Tarjeta Gráfica,2,800,Equipos,Sur
+474,2026-02-27,Teclado,6,120,Periféricos,Este
+475,2026-04-11,Disco SSD,3,150,Accesorios,Este
+476,2026-03-30,Mouse,6,50,Periféricos,Sur
+477,2026-02-02,Mouse,5,50,Periféricos,Oeste
+478,2026-02-13,Teclado,2,120,Periféricos,Norte
+479,2026-02-02,Disco SSD,10,150,Accesorios,Oeste
+480,2026-01-18,Teclado,6,120,Periféricos,Este
+481,2026-04-07,Teclado,8,120,Periféricos,Oeste
+482,2025-12-24,Auriculares,8,80,Accesorios,Norte
+483,2026-01-31,Disco SSD,9,150,Accesorios,Oeste
+484,2025-12-13,Monitor,10,350,Equipos,Este
+485,2026-05-02,Laptop,2,2500,Equipos,Oeste
+486,2025-12-28,Tarjeta Gráfica,2,800,Equipos,Norte
+487,2026-03-04,Disco SSD,3,150,Accesorios,Este
+488,2026-03-13,Disco SSD,6,150,Accesorios,Norte
+489,2026-03-03,Laptop,3,2500,Equipos,Sur
+490,2026-04-09,Auriculares,2,80,Accesorios,Oeste
+491,2026-05-09,Tarjeta Gráfica,3,800,Equipos,Este
+492,2026-03-11,Mouse,3,50,Periféricos,Norte
+493,2026-01-06,Webcam,6,90,Accesorios,Este
+494,2026-04-08,Monitor,10,350,Equipos,Oeste
+495,2026-01-05,Laptop,1,2500,Equipos,Norte
+496,2026-01-08,Webcam,8,90,Accesorios,Oeste
+497,2026-01-11,Teclado,6,120,Periféricos,Este
+498,2026-05-01,Disco SSD,10,150,Accesorios,Este
+499,2026-04-24,Webcam,9,90,Accesorios,Oeste
+500,2026-03-05,Auriculares,8,80,Accesorios,Norte
+501,2026-04-29,Webcam,2,90,Accesorios,Oeste
+502,2026-02-06,Auriculares,1,80,Accesorios,Oeste
+503,2026-01-13,Monitor,1,350,Equipos,Oeste
+504,2025-12-09,Disco SSD,3,150,Accesorios,Sur
+505,2026-03-23,Mouse,4,50,Periféricos,Norte
+506,2026-03-16,Webcam,7,90,Accesorios,Sur
+507,2025-12-16,Monitor,7,350,Equipos,Oeste
+508,2026-04-23,Teclado,9,120,Periféricos,Sur
+509,2026-02-19,Webcam,8,90,Accesorios,Oeste
+510,2026-04-19,Teclado,8,120,Periféricos,Este
+511,2026-01-19,Webcam,5,90,Accesorios,Oeste
+512,2026-01-27,Monitor,5,350,Equipos,Este
+513,2026-05-26,Auriculares,5,80,Accesorios,Sur
+514,2026-02-28,Tarjeta Gráfica,2,800,Equipos,Oeste
+515,2026-04-26,Auriculares,5,80,Accesorios,Norte
+516,2026-01-07,Disco SSD,7,150,Accesorios,Este
+517,2025-12-21,Auriculares,1,80,Accesorios,Este
+518,2026-04-02,Webcam,8,90,Accesorios,Este
+519,2026-04-23,Monitor,4,350,Equipos,Este
+520,2026-05-07,Auriculares,3,80,Accesorios,Norte
+521,2026-05-21,Monitor,4,350,Equipos,Norte
+522,2025-12-26,Monitor,4,350,Equipos,Norte
+523,2025-12-26,Disco SSD,6,150,Accesorios,Oeste
+524,2026-03-15,Teclado,1,120,Periféricos,Sur
+525,2026-02-12,Tarjeta Gráfica,2,800,Equipos,Sur
+526,2025-12-23,Webcam,5,90,Accesorios,Norte
+527,2026-01-14,Monitor,9,350,Equipos,Norte
+528,2026-03-12,Disco SSD,3,150,Accesorios,Norte
+529,2025-12-10,Tarjeta Gráfica,1,800,Equipos,Este
+530,2026-02-24,Laptop,2,2500,Equipos,Norte
+531,2026-01-04,Auriculares,8,80,Accesorios,Oeste
+532,2025-12-29,Tarjeta Gráfica,2,800,Equipos,Sur
+533,2026-05-15,Webcam,3,90,Accesorios,Oeste
+534,2026-02-25,Auriculares,3,80,Accesorios,Norte
+535,2026-01-14,Auriculares,10,80,Accesorios,Sur
+536,2025-12-23,Disco SSD,7,150,Accesorios,Este
+537,2026-01-05,Disco SSD,2,150,Accesorios,Sur
+538,2025-12-02,Tarjeta Gráfica,2,800,Equipos,Sur
+539,2026-03-25,Auriculares,7,80,Accesorios,Sur
+540,2026-04-29,Auriculares,6,80,Accesorios,Este
+541,2026-05-27,Laptop,2,2500,Equipos,Este
+542,2026-03-30,Monitor,1,350,Equipos,Norte
+543,2026-05-25,Auriculares,3,80,Accesorios,Oeste
+544,2026-03-05,Auriculares,2,80,Accesorios,Este
+545,2026-04-02,Monitor,4,350,Equipos,Sur
+546,2026-03-17,Teclado,8,120,Periféricos,Este
+547,2026-02-02,Tarjeta Gráfica,3,800,Equipos,Sur
+548,2026-04-15,Mouse,9,50,Periféricos,Oeste
+549,2025-12-16,Webcam,2,90,Accesorios,Norte
+550,2026-01-12,Monitor,10,350,Equipos,Sur
+551,2025-12-30,Webcam,9,90,Accesorios,Oeste
+552,2025-12-24,Monitor,10,350,Equipos,Oeste
+553,2026-01-03,Tarjeta Gráfica,1,800,Equipos,Oeste
+554,2026-04-23,Disco SSD,8,150,Accesorios,Norte
+555,2025-12-06,Tarjeta Gráfica,3,800,Equipos,Este
+556,2026-01-25,Disco SSD,5,150,Accesorios,Norte
+557,2026-02-27,Mouse,1,50,Periféricos,Oeste
+558,2025-12-18,Mouse,9,50,Periféricos,Norte
+559,2026-03-15,Tarjeta Gráfica,1,800,Equipos,Este
+560,2026-03-06,Teclado,3,120,Periféricos,Oeste
+561,2026-03-07,Disco SSD,8,150,Accesorios,Oeste
+562,2026-05-17,Mouse,9,50,Periféricos,Sur
+563,2026-04-17,Webcam,2,90,Accesorios,Sur
+564,2026-01-27,Disco SSD,9,150,Accesorios,Sur
+565,2026-03-29,Laptop,1,2500,Equipos,Este
+566,2026-01-28,Disco SSD,9,150,Accesorios,Oeste
+567,2026-01-09,Monitor,8,350,Equipos,Este
+568,2025-12-09,Auriculares,4,80,Accesorios,Norte
+569,2026-01-31,Disco SSD,10,150,Accesorios,Norte
+570,2026-05-02,Monitor,2,350,Equipos,Norte
+571,2026-02-01,Laptop,2,2500,Equipos,Norte
+572,2026-01-29,Laptop,2,2500,Equipos,Oeste
+573,2026-04-08,Monitor,1,350,Equipos,Sur
+574,2026-04-27,Auriculares,4,80,Accesorios,Este
+575,2026-01-06,Webcam,4,90,Accesorios,Este
+576,2026-02-09,Monitor,7,350,Equipos,Este
+577,2026-05-10,Laptop,3,2500,Equipos,Sur
+578,2025-12-13,Disco SSD,9,150,Accesorios,Oeste
+579,2026-05-28,Webcam,7,90,Accesorios,Este
+580,2026-02-15,Disco SSD,7,150,Accesorios,Sur
+581,2026-01-31,Disco SSD,3,150,Accesorios,Oeste
+582,2026-03-29,Monitor,5,350,Equipos,Sur
+583,2026-03-17,Laptop,3,2500,Equipos,Oeste
+584,2026-02-04,Teclado,7,120,Periféricos,Sur
+585,2026-03-26,Monitor,6,350,Equipos,Norte
+586,2025-12-14,Webcam,2,90,Accesorios,Sur
+587,2025-12-19,Auriculares,7,80,Accesorios,Norte
+588,2026-04-02,Monitor,10,350,Equipos,Sur
+589,2025-12-04,Monitor,6,350,Equipos,Este
+590,2026-04-02,Monitor,4,350,Equipos,Norte
+591,2026-03-12,Monitor,10,350,Equipos,Sur
+592,2026-02-11,Monitor,9,350,Equipos,Este
+593,2026-02-17,Disco SSD,8,150,Accesorios,Este
+594,2026-03-30,Auriculares,6,80,Accesorios,Oeste
+595,2026-01-22,Mouse,8,50,Periféricos,Este
+596,2025-12-12,Webcam,6,90,Accesorios,Oeste
+597,2026-02-05,Monitor,3,350,Equipos,Norte
+598,2026-01-20,Disco SSD,5,150,Accesorios,Sur
+599,2026-04-25,Webcam,4,90,Accesorios,Oeste
+600,2026-02-04,Monitor,8,350,Equipos,Este
+601,2026-03-28,Tarjeta Gráfica,3,800,Equipos,Oeste
+602,2026-01-05,Teclado,6,120,Periféricos,Sur
+603,2026-04-14,Tarjeta Gráfica,1,800,Equipos,Norte
+604,2025-12-02,Laptop,1,2500,Equipos,Norte
+605,2025-12-18,Disco SSD,3,150,Accesorios,Sur
+606,2026-04-09,Teclado,1,120,Periféricos,Sur
+607,2026-05-08,Tarjeta Gráfica,2,800,Equipos,Norte
+608,2025-12-05,Tarjeta Gráfica,3,800,Equipos,Oeste
+609,2025-12-04,Laptop,3,2500,Equipos,Oeste
+610,2026-04-17,Laptop,3,2500,Equipos,Este
+611,2026-01-15,Auriculares,1,80,Accesorios,Oeste
+612,2026-01-31,Mouse,2,50,Periféricos,Sur
+613,2026-03-01,Monitor,10,350,Equipos,Este
+614,2026-03-06,Auriculares,7,80,Accesorios,Norte
+615,2026-05-28,Disco SSD,8,150,Accesorios,Sur
+616,2026-05-17,Monitor,5,350,Equipos,Norte
+617,2026-03-08,Laptop,1,2500,Equipos,Oeste
+618,2025-12-15,Disco SSD,9,150,Accesorios,Oeste
+619,2025-12-22,Laptop,3,2500,Equipos,Sur
+620,2026-04-24,Tarjeta Gráfica,2,800,Equipos,Este
+621,2026-01-28,Mouse,9,50,Periféricos,Norte
+622,2026-02-08,Monitor,10,350,Equipos,Oeste
+623,2026-04-19,Laptop,1,2500,Equipos,Este
+624,2025-12-05,Laptop,1,2500,Equipos,Este
+625,2026-03-12,Monitor,10,350,Equipos,Sur
+626,2026-04-24,Mouse,5,50,Periféricos,Sur
+627,2026-05-23,Monitor,10,350,Equipos,Oeste
+628,2026-05-26,Webcam,7,90,Accesorios,Sur
+629,2025-12-14,Mouse,9,50,Periféricos,Este
+630,2025-12-20,Mouse,7,50,Periféricos,Sur
+631,2026-02-22,Webcam,10,90,Accesorios,Oeste
+632,2026-03-26,Laptop,3,2500,Equipos,Este
+633,2026-04-21,Tarjeta Gráfica,1,800,Equipos,Este
+634,2026-05-24,Disco SSD,7,150,Accesorios,Sur
+635,2026-02-02,Disco SSD,2,150,Accesorios,Este
+636,2026-01-09,Mouse,2,50,Periféricos,Este
+637,2026-02-20,Disco SSD,3,150,Accesorios,Oeste
+638,2025-12-02,Webcam,2,90,Accesorios,Norte
+639,2026-02-08,Auriculares,8,80,Accesorios,Este
+640,2026-01-17,Mouse,3,50,Periféricos,Norte
+641,2025-12-27,Disco SSD,8,150,Accesorios,Oeste
+642,2026-04-21,Laptop,1,2500,Equipos,Este
+643,2026-03-09,Mouse,10,50,Periféricos,Este
+644,2026-03-10,Laptop,2,2500,Equipos,Oeste
+645,2026-04-26,Mouse,9,50,Periféricos,Sur
+646,2026-01-05,Teclado,7,120,Periféricos,Sur
+647,2026-04-06,Auriculares,5,80,Accesorios,Este
+648,2026-03-22,Teclado,2,120,Periféricos,Sur
+649,2026-04-03,Auriculares,7,80,Accesorios,Este
+650,2026-02-02,Mouse,6,50,Periféricos,Este
+651,2026-03-28,Tarjeta Gráfica,3,800,Equipos,Sur
+652,2025-12-02,Mouse,3,50,Periféricos,Este
+653,2026-02-23,Disco SSD,6,150,Accesorios,Oeste
+654,2026-05-16,Tarjeta Gráfica,2,800,Equipos,Oeste
+655,2026-05-04,Teclado,5,120,Periféricos,Este
+656,2026-01-15,Monitor,8,350,Equipos,Este
+657,2026-05-27,Disco SSD,6,150,Accesorios,Este
+658,2026-02-22,Tarjeta Gráfica,3,800,Equipos,Sur
+659,2026-03-04,Disco SSD,5,150,Accesorios,Oeste
+660,2026-05-01,Mouse,10,50,Periféricos,Sur
+661,2026-03-29,Teclado,9,120,Periféricos,Norte
+662,2026-05-27,Monitor,8,350,Equipos,Este
+663,2026-01-05,Mouse,7,50,Periféricos,Oeste
+664,2026-05-18,Auriculares,4,80,Accesorios,Este
+665,2025-12-19,Teclado,7,120,Periféricos,Oeste
+666,2026-04-29,Tarjeta Gráfica,3,800,Equipos,Oeste
+667,2026-04-19,Disco SSD,9,150,Accesorios,Oeste
+668,2025-12-28,Laptop,2,2500,Equipos,Norte
+669,2026-05-15,Monitor,6,350,Equipos,Sur
+670,2026-02-23,Laptop,3,2500,Equipos,Oeste
+671,2025-12-26,Disco SSD,2,150,Accesorios,Norte
+672,2026-03-25,Auriculares,4,80,Accesorios,Sur
+673,2026-05-23,Webcam,7,90,Accesorios,Oeste
+674,2026-04-03,Teclado,6,120,Periféricos,Norte
+675,2025-12-22,Mouse,5,50,Periféricos,Oeste
+676,2026-02-18,Mouse,3,50,Periféricos,Este
+677,2026-04-13,Webcam,8,90,Accesorios,Sur
+678,2025-12-25,Tarjeta Gráfica,2,800,Equipos,Oeste
+679,2026-02-20,Tarjeta Gráfica,3,800,Equipos,Oeste
+680,2025-12-30,Mouse,5,50,Periféricos,Norte
+681,2026-05-23,Laptop,2,2500,Equipos,Norte
+682,2026-04-21,Teclado,4,120,Periféricos,Sur
+683,2026-03-29,Teclado,6,120,Periféricos,Oeste
+684,2026-01-17,Monitor,7,350,Equipos,Sur
+685,2026-05-07,Disco SSD,7,150,Accesorios,Norte
+686,2026-03-10,Monitor,8,350,Equipos,Oeste
+687,2026-01-22,Laptop,3,2500,Equipos,Sur
+688,2026-04-17,Auriculares,2,80,Accesorios,Norte
+689,2026-01-20,Teclado,6,120,Periféricos,Este
+690,2026-05-21,Tarjeta Gráfica,1,800,Equipos,Este
+691,2026-05-02,Tarjeta Gráfica,3,800,Equipos,Este
+692,2026-04-30,Disco SSD,10,150,Accesorios,Oeste
+693,2026-03-28,Mouse,6,50,Periféricos,Este
+694,2026-05-22,Teclado,5,120,Periféricos,Norte
+695,2026-01-31,Teclado,6,120,Periféricos,Norte
+696,2026-03-06,Auriculares,2,80,Accesorios,Sur
+697,2026-03-18,Teclado,9,120,Periféricos,Oeste
+698,2026-03-19,Teclado,10,120,Periféricos,Oeste
+699,2026-04-22,Teclado,8,120,Periféricos,Sur
+700,2026-01-05,Teclado,8,120,Periféricos,Este
+701,2026-05-08,Teclado,6,120,Periféricos,Oeste
+702,2026-04-04,Laptop,2,2500,Equipos,Norte
+703,2026-04-23,Teclado,4,120,Periféricos,Oeste
+704,2026-03-17,Tarjeta Gráfica,2,800,Equipos,Oeste
+705,2025-12-22,Tarjeta Gráfica,2,800,Equipos,Sur
+706,2025-12-09,Laptop,1,2500,Equipos,Este
+707,2026-01-13,Auriculares,4,80,Accesorios,Este
+708,2026-04-20,Tarjeta Gráfica,3,800,Equipos,Oeste
+709,2026-02-07,Mouse,10,50,Periféricos,Norte
+710,2026-03-23,Webcam,9,90,Accesorios,Norte
+711,2026-05-17,Monitor,7,350,Equipos,Norte
+712,2026-03-26,Monitor,5,350,Equipos,Norte
+713,2026-03-23,Auriculares,6,80,Accesorios,Norte
+714,2026-04-30,Mouse,4,50,Periféricos,Sur
+715,2026-01-12,Webcam,10,90,Accesorios,Oeste
+716,2025-12-16,Teclado,4,120,Periféricos,Sur
+717,2026-05-02,Webcam,9,90,Accesorios,Este
+718,2026-02-13,Teclado,6,120,Periféricos,Este
+719,2026-01-04,Auriculares,9,80,Accesorios,Norte
+720,2026-05-17,Disco SSD,1,150,Accesorios,Este
+721,2026-01-07,Teclado,3,120,Periféricos,Sur
+722,2026-04-05,Webcam,4,90,Accesorios,Oeste
+723,2026-05-10,Teclado,10,120,Periféricos,Este
+724,2025-12-20,Disco SSD,7,150,Accesorios,Oeste
+725,2026-05-27,Mouse,7,50,Periféricos,Este
+726,2026-02-22,Webcam,8,90,Accesorios,Oeste
+727,2026-03-28,Laptop,3,2500,Equipos,Norte
+728,2026-01-25,Webcam,2,90,Accesorios,Oeste
+729,2026-02-07,Disco SSD,4,150,Accesorios,Oeste
+730,2026-04-20,Webcam,5,90,Accesorios,Este
+731,2026-02-26,Teclado,10,120,Periféricos,Oeste
+732,2026-05-10,Laptop,1,2500,Equipos,Norte
+733,2026-01-10,Tarjeta Gráfica,1,800,Equipos,Norte
+734,2026-03-20,Tarjeta Gráfica,2,800,Equipos,Norte
+735,2026-01-10,Monitor,3,350,Equipos,Este
+736,2026-02-03,Auriculares,2,80,Accesorios,Este
+737,2025-12-14,Mouse,6,50,Periféricos,Sur
+738,2026-03-20,Disco SSD,5,150,Accesorios,Sur
+739,2026-01-24,Mouse,2,50,Periféricos,Norte
+740,2026-05-01,Tarjeta Gráfica,1,800,Equipos,Sur
+741,2025-12-03,Monitor,9,350,Equipos,Oeste
+742,2025-12-31,Laptop,3,2500,Equipos,Este
+743,2025-12-19,Disco SSD,3,150,Accesorios,Oeste
+744,2025-12-27,Monitor,7,350,Equipos,Norte
+745,2026-02-15,Mouse,6,50,Periféricos,Este
+746,2026-05-14,Teclado,7,120,Periféricos,Sur
+747,2026-05-06,Teclado,2,120,Periféricos,Norte
+748,2026-01-24,Teclado,8,120,Periféricos,Este
+749,2026-01-25,Teclado,7,120,Periféricos,Oeste
+750,2026-01-01,Mouse,2,50,Periféricos,Sur
+751,2026-02-19,Disco SSD,6,150,Accesorios,Oeste
+752,2026-05-15,Teclado,4,120,Periféricos,Este
+753,2026-05-26,Mouse,4,50,Periféricos,Este
+754,2026-01-22,Laptop,3,2500,Equipos,Este
+755,2026-05-15,Monitor,7,350,Equipos,Este
+756,2026-03-09,Laptop,1,2500,Equipos,Oeste
+757,2026-05-13,Mouse,4,50,Periféricos,Oeste
+758,2026-03-03,Mouse,9,50,Periféricos,Norte
+759,2026-04-25,Webcam,3,90,Accesorios,Oeste
+760,2026-03-31,Disco SSD,6,150,Accesorios,Sur
+761,2025-12-04,Mouse,1,50,Periféricos,Norte
+762,2025-12-16,Auriculares,4,80,Accesorios,Norte
+763,2026-05-10,Disco SSD,9,150,Accesorios,Este
+764,2025-12-22,Disco SSD,7,150,Accesorios,Oeste
+765,2026-02-18,Teclado,5,120,Periféricos,Norte
+766,2026-01-09,Mouse,9,50,Periféricos,Sur
+767,2026-02-18,Webcam,7,90,Accesorios,Norte
+768,2026-02-01,Disco SSD,4,150,Accesorios,Norte
+769,2026-03-27,Mouse,7,50,Periféricos,Norte
+770,2025-12-31,Laptop,2,2500,Equipos,Sur
+771,2026-05-29,Laptop,3,2500,Equipos,Sur
+772,2026-02-27,Laptop,1,2500,Equipos,Oeste
+773,2026-01-02,Auriculares,3,80,Accesorios,Este
+774,2026-02-24,Auriculares,2,80,Accesorios,Norte
+775,2026-02-06,Disco SSD,5,150,Accesorios,Norte
+776,2026-04-10,Mouse,8,50,Periféricos,Oeste
+777,2026-04-25,Webcam,1,90,Accesorios,Oeste
+778,2026-02-04,Teclado,6,120,Periféricos,Sur
+779,2026-01-28,Mouse,10,50,Periféricos,Norte
+780,2026-02-01,Laptop,1,2500,Equipos,Norte
+781,2026-03-09,Laptop,2,2500,Equipos,Este
+782,2026-04-21,Teclado,3,120,Periféricos,Norte
+783,2026-02-02,Disco SSD,4,150,Accesorios,Este
+784,2025-12-20,Disco SSD,6,150,Accesorios,Este
+785,2026-01-15,Webcam,2,90,Accesorios,Norte
+786,2026-03-13,Monitor,9,350,Equipos,Norte
+787,2026-02-18,Mouse,8,50,Periféricos,Este
+788,2025-12-03,Webcam,2,90,Accesorios,Oeste
+789,2026-04-24,Webcam,4,90,Accesorios,Este
+790,2026-03-29,Auriculares,10,80,Accesorios,Sur
+791,2026-01-20,Webcam,10,90,Accesorios,Oeste
+792,2026-03-15,Monitor,3,350,Equipos,Norte
+793,2026-05-12,Laptop,1,2500,Equipos,Este
+794,2026-05-18,Laptop,2,2500,Equipos,Norte
+795,2026-01-22,Disco SSD,5,150,Accesorios,Norte
+796,2025-12-16,Monitor,7,350,Equipos,Oeste
+797,2025-12-12,Teclado,5,120,Periféricos,Norte
+798,2026-05-29,Monitor,9,350,Equipos,Oeste
+799,2026-04-28,Webcam,8,90,Accesorios,Norte
+800,2026-05-13,Mouse,9,50,Periféricos,Sur
+801,2026-03-22,Disco SSD,2,150,Accesorios,Norte
+802,2026-02-05,Teclado,4,120,Periféricos,Este
+803,2026-02-20,Webcam,7,90,Accesorios,Este
+804,2025-12-20,Tarjeta Gráfica,2,800,Equipos,Sur
+805,2026-01-09,Monitor,3,350,Equipos,Norte
+806,2026-03-30,Mouse,3,50,Periféricos,Oeste
+807,2026-04-17,Webcam,7,90,Accesorios,Norte
+808,2026-02-17,Webcam,4,90,Accesorios,Oeste
+809,2025-12-24,Tarjeta Gráfica,2,800,Equipos,Norte
+810,2026-01-25,Teclado,5,120,Periféricos,Norte
+811,2026-02-02,Webcam,3,90,Accesorios,Norte
+812,2026-05-23,Webcam,7,90,Accesorios,Norte
+813,2025-12-08,Auriculares,5,80,Accesorios,Sur
+814,2025-12-25,Disco SSD,8,150,Accesorios,Sur
+815,2026-01-01,Tarjeta Gráfica,1,800,Equipos,Sur
+816,2026-01-03,Laptop,1,2500,Equipos,Sur
+817,2026-05-25,Monitor,7,350,Equipos,Este
+818,2025-12-20,Mouse,10,50,Periféricos,Este
+819,2026-05-15,Laptop,1,2500,Equipos,Sur
+820,2026-02-23,Tarjeta Gráfica,1,800,Equipos,Norte
+821,2025-12-13,Mouse,1,50,Periféricos,Oeste
+822,2026-03-12,Teclado,10,120,Periféricos,Oeste
+823,2026-05-24,Tarjeta Gráfica,1,800,Equipos,Oeste
+824,2026-01-24,Disco SSD,3,150,Accesorios,Este
+825,2026-03-25,Teclado,5,120,Periféricos,Este
+826,2026-05-15,Teclado,1,120,Periféricos,Sur
+827,2026-04-20,Auriculares,8,80,Accesorios,Oeste
+828,2026-02-10,Tarjeta Gráfica,1,800,Equipos,Norte
+829,2026-01-21,Disco SSD,3,150,Accesorios,Oeste
+830,2026-03-08,Monitor,9,350,Equipos,Norte
+831,2026-02-27,Webcam,8,90,Accesorios,Oeste
+832,2026-01-16,Webcam,7,90,Accesorios,Este
+833,2025-12-08,Laptop,2,2500,Equipos,Sur
+834,2026-04-15,Auriculares,1,80,Accesorios,Oeste
+835,2026-01-10,Webcam,10,90,Accesorios,Sur
+836,2026-02-07,Mouse,4,50,Periféricos,Sur
+837,2026-03-01,Laptop,1,2500,Equipos,Oeste
+838,2026-05-01,Teclado,3,120,Periféricos,Sur
+839,2026-05-30,Webcam,6,90,Accesorios,Norte
+840,2026-04-24,Webcam,10,90,Accesorios,Sur
+841,2026-01-14,Monitor,8,350,Equipos,Este
+842,2025-12-15,Tarjeta Gráfica,1,800,Equipos,Norte
+843,2025-12-06,Monitor,10,350,Equipos,Sur
+844,2026-05-07,Tarjeta Gráfica,1,800,Equipos,Este
+845,2026-01-15,Monitor,3,350,Equipos,Este
+846,2026-01-07,Webcam,1,90,Accesorios,Norte
+847,2025-12-19,Teclado,2,120,Periféricos,Este
+848,2026-02-25,Webcam,7,90,Accesorios,Norte
+849,2026-01-10,Auriculares,6,80,Accesorios,Sur
+850,2026-01-14,Disco SSD,8,150,Accesorios,Este
+851,2026-03-07,Webcam,4,90,Accesorios,Sur
+852,2026-01-15,Auriculares,5,80,Accesorios,Sur
+853,2026-04-25,Laptop,3,2500,Equipos,Oeste
+854,2026-05-06,Laptop,1,2500,Equipos,Este
+855,2026-04-07,Monitor,10,350,Equipos,Norte
+856,2026-01-30,Teclado,6,120,Periféricos,Norte
+857,2026-05-12,Webcam,6,90,Accesorios,Sur
+858,2025-12-03,Mouse,6,50,Periféricos,Oeste
+859,2026-05-27,Auriculares,4,80,Accesorios,Sur
+860,2025-12-28,Mouse,6,50,Periféricos,Este
+861,2026-03-23,Laptop,1,2500,Equipos,Oeste
+862,2026-04-06,Disco SSD,3,150,Accesorios,Oeste
+863,2025-12-26,Disco SSD,6,150,Accesorios,Oeste
+864,2026-01-11,Tarjeta Gráfica,3,800,Equipos,Sur
+865,2026-02-14,Tarjeta Gráfica,1,800,Equipos,Norte
+866,2025-12-27,Laptop,2,2500,Equipos,Este
+867,2026-03-07,Mouse,6,50,Periféricos,Sur
+868,2026-02-25,Teclado,2,120,Periféricos,Norte
+869,2026-03-21,Tarjeta Gráfica,3,800,Equipos,Norte
+870,2026-01-10,Teclado,10,120,Periféricos,Oeste
+871,2026-01-22,Laptop,1,2500,Equipos,Este
+872,2026-05-19,Monitor,7,350,Equipos,Este
+873,2025-12-25,Auriculares,5,80,Accesorios,Sur
+874,2026-01-09,Laptop,2,2500,Equipos,Oeste
+875,2026-03-20,Laptop,2,2500,Equipos,Norte
+876,2026-01-21,Mouse,5,50,Periféricos,Oeste
+877,2026-01-13,Mouse,1,50,Periféricos,Sur
+878,2025-12-30,Auriculares,2,80,Accesorios,Oeste
+879,2026-04-05,Auriculares,7,80,Accesorios,Oeste
+880,2026-01-17,Auriculares,2,80,Accesorios,Oeste
+881,2026-01-17,Webcam,7,90,Accesorios,Este
+882,2026-03-23,Tarjeta Gráfica,1,800,Equipos,Este
+883,2026-02-07,Tarjeta Gráfica,2,800,Equipos,Sur
+884,2025-12-22,Laptop,1,2500,Equipos,Norte
+885,2026-04-30,Webcam,9,90,Accesorios,Oeste
+886,2026-03-10,Monitor,9,350,Equipos,Norte
+887,2026-04-26,Disco SSD,9,150,Accesorios,Oeste
+888,2025-12-21,Monitor,8,350,Equipos,Este
+889,2025-12-31,Disco SSD,1,150,Accesorios,Sur
+890,2026-01-24,Tarjeta Gráfica,1,800,Equipos,Sur
+891,2026-03-19,Monitor,3,350,Equipos,Norte
+892,2026-05-10,Mouse,7,50,Periféricos,Sur
+893,2026-02-20,Teclado,10,120,Periféricos,Este
+894,2026-04-22,Mouse,2,50,Periféricos,Oeste
+895,2026-02-09,Disco SSD,9,150,Accesorios,Este
+896,2025-12-29,Tarjeta Gráfica,1,800,Equipos,Oeste
+897,2026-04-25,Disco SSD,3,150,Accesorios,Sur
+898,2026-02-12,Mouse,2,50,Periféricos,Norte
+899,2026-03-09,Webcam,7,90,Accesorios,Este
+900,2025-12-10,Tarjeta Gráfica,3,800,Equipos,Oeste
+901,2026-01-06,Teclado,5,120,Periféricos,Oeste
+902,2026-02-23,Disco SSD,1,150,Accesorios,Oeste
+903,2026-02-07,Monitor,1,350,Equipos,Oeste
+904,2026-02-16,Webcam,1,90,Accesorios,Este
+905,2026-05-28,Auriculares,5,80,Accesorios,Oeste
+906,2026-02-15,Mouse,4,50,Periféricos,Sur
+907,2026-03-17,Tarjeta Gráfica,2,800,Equipos,Este
+908,2026-01-24,Mouse,4,50,Periféricos,Oeste
+909,2025-12-15,Disco SSD,8,150,Accesorios,Este
+910,2026-04-09,Teclado,2,120,Periféricos,Este
+911,2026-01-14,Disco SSD,3,150,Accesorios,Norte
+912,2026-02-02,Monitor,4,350,Equipos,Norte
+913,2026-03-03,Laptop,2,2500,Equipos,Norte
+914,2026-03-29,Monitor,5,350,Equipos,Este
+915,2026-01-31,Disco SSD,2,150,Accesorios,Norte
+916,2026-01-15,Webcam,8,90,Accesorios,Oeste
+917,2026-02-27,Tarjeta Gráfica,3,800,Equipos,Este
+918,2026-02-11,Teclado,5,120,Periféricos,Norte
+919,2026-01-11,Laptop,2,2500,Equipos,Norte
+920,2026-05-23,Monitor,4,350,Equipos,Sur
+921,2026-04-11,Monitor,5,350,Equipos,Oeste
+922,2026-04-01,Laptop,3,2500,Equipos,Norte
+923,2026-01-27,Teclado,3,120,Periféricos,Norte
+924,2026-05-14,Auriculares,10,80,Accesorios,Este
+925,2026-02-28,Auriculares,7,80,Accesorios,Oeste
+926,2026-03-30,Tarjeta Gráfica,2,800,Equipos,Sur
+927,2026-04-29,Auriculares,9,80,Accesorios,Oeste
+928,2026-04-23,Mouse,1,50,Periféricos,Este
+929,2026-04-03,Auriculares,5,80,Accesorios,Norte
+930,2026-05-13,Mouse,6,50,Periféricos,Este
+931,2026-05-17,Webcam,5,90,Accesorios,Este
+932,2026-04-12,Auriculares,4,80,Accesorios,Sur
+933,2026-05-19,Monitor,1,350,Equipos,Oeste
+934,2026-05-17,Webcam,3,90,Accesorios,Norte
+935,2026-03-18,Tarjeta Gráfica,2,800,Equipos,Este
+936,2026-04-29,Disco SSD,7,150,Accesorios,Norte
+937,2026-05-25,Monitor,6,350,Equipos,Sur
+938,2026-04-09,Tarjeta Gráfica,3,800,Equipos,Este
+939,2026-02-14,Auriculares,3,80,Accesorios,Sur
+940,2026-02-05,Mouse,8,50,Periféricos,Sur
+941,2026-01-26,Teclado,6,120,Periféricos,Norte
+942,2026-03-18,Webcam,4,90,Accesorios,Este
+943,2026-04-29,Webcam,6,90,Accesorios,Este
+944,2026-03-31,Auriculares,8,80,Accesorios,Norte
+945,2026-03-31,Laptop,3,2500,Equipos,Norte
+946,2026-05-24,Monitor,9,350,Equipos,Norte
+947,2026-03-16,Disco SSD,9,150,Accesorios,Este
+948,2026-01-21,Laptop,1,2500,Equipos,Sur
+949,2026-01-06,Webcam,7,90,Accesorios,Oeste
+950,2026-04-04,Webcam,3,90,Accesorios,Norte
+951,2026-05-12,Webcam,3,90,Accesorios,Este
+952,2026-02-09,Laptop,1,2500,Equipos,Oeste
+953,2026-04-05,Monitor,3,350,Equipos,Sur
+954,2026-05-12,Mouse,3,50,Periféricos,Oeste
+955,2026-04-02,Disco SSD,7,150,Accesorios,Oeste
+956,2026-04-16,Disco SSD,1,150,Accesorios,Norte
+957,2026-02-21,Monitor,6,350,Equipos,Norte
+958,2026-05-10,Monitor,1,350,Equipos,Norte
+959,2026-02-18,Monitor,4,350,Equipos,Este
+960,2026-04-08,Teclado,2,120,Periféricos,Oeste
+961,2025-12-12,Auriculares,3,80,Accesorios,Norte
+962,2026-04-13,Auriculares,5,80,Accesorios,Oeste
+963,2026-02-26,Webcam,7,90,Accesorios,Sur
+964,2026-01-12,Tarjeta Gráfica,2,800,Equipos,Sur
+965,2026-01-27,Disco SSD,1,150,Accesorios,Sur
+966,2026-04-30,Teclado,4,120,Periféricos,Norte
+967,2026-05-16,Teclado,2,120,Periféricos,Este
+968,2026-04-16,Laptop,2,2500,Equipos,Este
+969,2026-05-19,Laptop,3,2500,Equipos,Norte
+970,2026-05-26,Mouse,1,50,Periféricos,Norte
+971,2026-03-08,Mouse,7,50,Periféricos,Oeste
+972,2026-04-01,Mouse,9,50,Periféricos,Este
+973,2026-02-16,Teclado,4,120,Periféricos,Norte
+974,2026-05-09,Disco SSD,2,150,Accesorios,Este
+975,2026-04-10,Teclado,7,120,Periféricos,Norte
+976,2025-12-28,Mouse,5,50,Periféricos,Norte
+977,2026-02-06,Tarjeta Gráfica,1,800,Equipos,Sur
+978,2026-02-14,Monitor,6,350,Equipos,Oeste
+979,2026-01-23,Teclado,1,120,Periféricos,Oeste
+980,2025-12-01,Tarjeta Gráfica,2,800,Equipos,Sur
+981,2025-12-29,Laptop,3,2500,Equipos,Norte
+982,2026-04-10,Tarjeta Gráfica,1,800,Equipos,Norte
+983,2026-05-14,Mouse,2,50,Periféricos,Este
+984,2026-02-06,Monitor,8,350,Equipos,Este
+985,2026-01-14,Tarjeta Gráfica,1,800,Equipos,Norte
+986,2026-05-23,Laptop,2,2500,Equipos,Este
+987,2025-12-25,Webcam,7,90,Accesorios,Norte
+988,2026-05-19,Laptop,1,2500,Equipos,Sur
+989,2026-03-23,Teclado,6,120,Periféricos,Este
+990,2026-02-26,Auriculares,2,80,Accesorios,Este
+991,2026-03-13,Teclado,2,120,Periféricos,Oeste
+992,2026-05-26,Tarjeta Gráfica,2,800,Equipos,Oeste
+993,2025-12-29,Tarjeta Gráfica,2,800,Equipos,Sur
+994,2025-12-27,Teclado,1,120,Periféricos,Sur
+995,2026-04-25,Disco SSD,10,150,Accesorios,Oeste
+996,2026-03-02,Tarjeta Gráfica,1,800,Equipos,Oeste
+997,2026-04-03,Laptop,3,2500,Equipos,Sur
+998,2026-03-23,Tarjeta Gráfica,1,800,Equipos,Oeste
+999,2026-05-17,Laptop,1,2500,Equipos,Este
+1000,2026-05-21,Webcam,1,90,Accesorios,Sur

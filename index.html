@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosistema de Analítica e Ingeniería de Datos</title>
+    <!-- Google Fonts: Outfit (headings) & Inter (body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Estilos Base y Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19;
+            color: #f3f4f6;
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Gradientes del Fondo Dinámico */
+        body::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 60%;
+            height: 60%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.12) 0%, transparent 60%);
+            z-index: -1;
+            filter: blur(80px);
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            bottom: 10%;
+            right: -10%;
+            width: 70%;
+            height: 70%;
+            background: radial-gradient(circle, rgba(147, 51, 234, 0.14) 0%, transparent 60%);
+            z-index: -1;
+            filter: blur(100px);
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navegación Premium */
+        header {
+            padding: 24px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            background: rgba(11, 15, 25, 0.7);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            background: linear-gradient(90deg, #3b82f6, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        .cta-btn {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 0 60px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-badge {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            color: #3b82f6;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 24px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            margin-bottom: 24px;
+            background: linear-gradient(135deg, #ffffff 30%, #9ca3af 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #60a5fa, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #9ca3af;
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            font-weight: 300;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #ffffff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Glassmorphism Cards Container */
+        .features {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            color: #9ca3af;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        /* Tarjeta de Vidrio (Glassmorphic) */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.05));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: 0;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(96, 165, 250, 0.3);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15);
+        }
+
+        .glass-card:hover::before {
+            opacity: 1;
+        }
+
+        .card-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 28px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            font-size: 1.5rem;
+            color: #3b82f6;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover .card-icon {
+            background: #3b82f6;
+            color: #ffffff;
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+        }
+
+        .glass-card h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+
+        .glass-card p {
+            color: #9ca3af;
+            font-size: 0.95rem;
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        /* Arquitectura Visual Section */
+        .architecture {
+            padding: 80px 0;
+            background: rgba(17, 24, 39, 0.4);
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .arch-flow {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 900px;
+            margin: 40px auto 0 auto;
+        }
+
+        .flow-step {
+            display: flex;
+            background: rgba(255, 255, 255, 0.01);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 24px;
+            align-items: center;
+            gap: 24px;
+            transition: all 0.3s ease;
+        }
+
+        .flow-step:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 255, 255, 0.08);
+            transform: translateX(10px);
+        }
+
+        .step-num {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: rgba(59, 130, 246, 0.3);
+            min-width: 60px;
+        }
+
+        .flow-step:hover .step-num {
+            color: #3b82f6;
+            text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+        }
+
+        .step-details h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+
+        .step-details p {
+            color: #9ca3af;
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        /* Footer */
+        footer {
+            padding: 60px 0 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 16px;
+        }
+
+        .footer-logo span {
+            background: linear-gradient(90deg, #3b82f6, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        footer p {
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividad */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .hero-actions {
+                flex-direction: column;
+                padding: 0 40px;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <i class="fa-solid fa-network-wired"></i> SalesEngine
+            </div>
+            <ul class="nav-links">
+                <li><a href="#arquitectura">Arquitectura</a></li>
+                <li><a href="#componentes">Componentes</a></li>
+                <li><a href="#documentacion">Documentación</a></li>
+            </ul>
+            <a href="http://localhost:8501" target="_blank" class="cta-btn"><i class="fa-solid fa-rocket"></i> Iniciar App</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+        <div class="hero-badge">
+            <i class="fa-solid fa-sparkles"></i> Proyecto Final de Ingeniería de Datos & ML
+        </div>
+        <h1>Ecosistema de Análisis <br><span>Predictivo de Ventas</span></h1>
+        <p>Una infraestructura integral que combina la velocidad de procesamiento de <strong>PySpark</strong>, la eficiencia de <strong>Parquet</strong>, la explicabilidad de <strong>Random Forest</strong> y el poder de visualización de <strong>Streamlit</strong>.</p>
+        <div class="hero-actions">
+            <a href="http://localhost:8501" target="_blank" class="cta-btn" style="padding: 16px 36px; font-size: 1.05rem;"><i class="fa-solid fa-desktop"></i> Ver App Streamlit</a>
+            <a href="#arquitectura" class="btn-secondary">Explorar Arquitectura</a>
+        </div>
+    </section>
+
+    <!-- Componentes Section -->
+    <section class="features container" id="componentes">
+        <div class="section-header">
+            <h2>Componentes Core del Pipeline</h2>
+            <p>El proyecto ha sido diseñado siguiendo estándares de ingeniería modernos, dividiéndose en capas aisladas y optimizadas.</p>
+        </div>
+        
+        <div class="grid">
+            <!-- Spark Card -->
+            <div class="glass-card">
+                <div class="card-content">
+                    <div class="card-icon" style="color: #ea580c; border-color: rgba(234, 88, 12, 0.2); background: rgba(234, 88, 12, 0.1);">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Engine PySpark</h3>
+                    <p>Ingesta optimizada y perezosa del CSV de ventas diario. Procesa transacciones de forma masiva, calcula en paralelo la columna <code>total_venta</code> y automatiza la limpieza y validación de tipos del esquema.</p>
+                </div>
+            </div>
+            
+            <!-- Parquet Card -->
+            <div class="glass-card">
+                <div class="card-content">
+                    <div class="card-icon" style="color: #10b981; border-color: rgba(16, 185, 129, 0.2); background: rgba(16, 185, 129, 0.1);">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3>Almacenamiento Parquet</h3>
+                    <p>Persistencia optimizada en formato columnar Parquet con compresión Snappy. Esto reduce el uso de disco hasta en un 70% y acelera las consultas agregadas realizadas por la capa analítica de visualización.</p>
+                </div>
+            </div>
+            
+            <!-- ML Card -->
+            <div class="glass-card">
+                <div class="card-content">
+                    <div class="card-icon" style="color: #a855f7; border-color: rgba(168, 85, 247, 0.2); background: rgba(168, 85, 247, 0.1);">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3>Modelo Predictivo (ML)</h3>
+                    <p>Entrenamiento de un regresor <strong>Random Forest</strong> a través de un Pipeline estricto. Proyecta la cantidad de ventas estimadas y el stock ideal considerando la estacionalidad temporal y segmentación regional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Arquitectura Visual Section -->
+    <section class="architecture" id="arquitectura">
+        <div class="container">
+            <div class="section-header">
+                <h2>Arquitectura del Flujo de Datos</h2>
+                <p>El viaje que realiza la información de ventas desde su origen en bruto hasta transformarse en valor analítico para el negocio.</p>
+            </div>
+            
+            <div class="arch-flow">
+                <!-- Step 1 -->
+                <div class="flow-step">
+                    <div class="step-num">01</div>
+                    <div class="step-details">
+                        <h4>Ingesta de Datos y Ampliación Dummy</h4>
+                        <p>Partimos de los 3 registros mandatorios y expandimos a 1,000 registros dummy mediante un generador estacional estricto (<code>generate_data.py</code>), enriqueciendo la geografía y patrones de calendario.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="flow-step">
+                    <div class="step-num">02</div>
+                    <div class="step-details">
+                        <h4>Procesamiento y Normalización con PySpark</h4>
+                        <p>El script de Spark (<code>process_sales.py</code>) lee el CSV, infiere tipos, aplica transformaciones (<code>cantidad * precio</code>) para calcular <code>total_venta</code> y valida la integridad de los registros.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="flow-step">
+                    <div class="step-num">03</div>
+                    <div class="step-details">
+                        <h4>Serialización Columnar en Parquet</h4>
+                        <p>Los datos procesados se escriben físicamente en directorios optimizados con formato Parquet. Este paso permite indexación rápida y mapeo ágil para herramientas de visualización.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="flow-step">
+                    <div class="step-num">04</div>
+                    <div class="step-details">
+                        <h4>Entrenamiento de IA en Jupyter Notebook</h4>
+                        <p>Modelado del regresor en <code>ml_model.ipynb</code>. Evaluamos el error y coeficiente de determinación, graficamos la importancia de características y serializamos el Pipeline completo a un archivo <code>.pkl</code>.</p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="flow-step">
+                    <div class="step-num">05</div>
+                    <div class="step-details">
+                        <h4>Visualización e Interacción (Streamlit)</h4>
+                        <p>Construcción de un tablero interactivo en <code>app.py</code> que consume el archivo Parquet para analítica histórica y proporciona un cotizador en vivo consumiendo el modelo RandomForest entrenado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentacion / Instrucciones Section -->
+    <section class="features container" id="documentacion">
+        <div class="section-header">
+            <h2>Puesta en Marcha Rápida</h2>
+            <p>Sigue esta breve guía para arrancar el ecosistema completo en tu entorno de desarrollo local en pocos minutos.</p>
+        </div>
+        
+        <div class="glass-card" style="max-width: 800px; margin: 0 auto; background: rgba(17, 24, 39, 0.8);">
+            <div class="card-content">
+                <h3 style="margin-bottom: 20px;"><i class="fa-solid fa-terminal" style="color: #3b82f6;"></i> Consola de Comandos</h3>
+                <p style="margin-bottom: 12px; font-weight: 500; color: #ffffff;">1. Instala el entorno virtual y dependencias:</p>
+                <pre style="background: rgba(0,0,0,0.4); padding: 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); font-family: monospace; font-size: 0.9rem; color: #3b82f6; overflow-x: auto; margin-bottom: 20px;">
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt</pre>
+                
+                <p style="margin-bottom: 12px; font-weight: 500; color: #ffffff;">2. Genera los datos y ejecuta el procesamiento Big Data & ML:</p>
+                <pre style="background: rgba(0,0,0,0.4); padding: 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); font-family: monospace; font-size: 0.9rem; color: #3b82f6; overflow-x: auto; margin-bottom: 20px;">
+python generate_data.py
+python process_sales.py
+python train_model.py</pre>
+
+                <p style="margin-bottom: 12px; font-weight: 500; color: #ffffff;">3. Lanza la aplicación interactiva de Streamlit:</p>
+                <pre style="background: rgba(0,0,0,0.4); padding: 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); font-family: monospace; font-size: 0.9rem; color: #3b82f6; overflow-x: auto; margin-bottom: 20px;">
+streamlit run app.py</pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <i class="fa-solid fa-network-wired"></i> Sales<span>Engine</span>
+            </div>
+            <p>© 2026 Ecosistema Inteligente de Datos. Diseñado con fines analíticos y académicos.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

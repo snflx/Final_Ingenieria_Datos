@@ -1,0 +1,23 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Python cache y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datos procesados generados por el pipeline
+data/procesado/
+
+# Modelos entrenados serializados
+models/*.pkl
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
